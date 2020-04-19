@@ -11,7 +11,7 @@ put saxonsoc-ulx3s-linux-12f.bit fpga
 
 ## 85F version with 64 MB SDRAM
 
-You can use standard procedure above, but if you boot the Linux - you will have 32 MB of RAM. If you want to take advantage of 64 MB SDRAM, you have to go through the similar procedure as standard one (thanks to @dpavlin), but you need use *saxonsoc-ulx3s-linux-85-64mem.bit* bitstream and to interrupt u-boot autoload and issue following command (0:1 is for first partition, 0:2 is for second partition, etc):
+You can use standard procedure above, but if you boot the Linux - you will have 32 MB of RAM. If you want to take advantage of 64 MB SDRAM, you have to go through the similar procedure as standard one (thanks to @dpavlin), but you need use *saxonsoc-ulx3s-linux-85-64mem.bit* bitstream and to interrupt u-boot autoload and issue following command:
 ```
 load mmc 0:1 0x80000000 /boot/uImage;load mmc 0:1 0x81EF0000 /boot/dtb;fdt add 0x81EF0000;fdt memory 0x80000000 0x04000000;bootm 0x80000000 - 0x81EF0000
 ```
