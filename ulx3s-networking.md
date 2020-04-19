@@ -34,3 +34,10 @@ echo 1 > /proc/sys/net/ipv4/ip_forward
 iptables --table nat --append POSTROUTING -s x.x.x.x -j MASQUERADE
 iptables --append FORWARD -d x.x.x.x -j ACCEPT
 ```
+
+## Credits
+
+* Paul Ruiz
+* EMARD
+* kost
+
