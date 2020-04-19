@@ -9,6 +9,8 @@ y.y.y.y = ESP32 IP address (ESP32 wireless interface)
 You need to configure PPP according to instructions described here:
 https://github.com/emard/esp32ppp
 
+# Acccesing Internet from Saxon Linux
+
 ## If your router supports static routes
 
 Configure your ESP32 to connect via PPP to Ulx3s SaxonSoc Linux. After that you just need to add static host route to the IP of the FPGA PPP side and gateway should be ESP32 IP address. If you have Linux on your router it is equvivalent of:
