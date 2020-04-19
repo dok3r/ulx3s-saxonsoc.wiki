@@ -32,7 +32,7 @@ config 'route' 'saxon'
 
 ## If your router does not support static routes
 
-If your router does not support static routes, but you have some Linux machine on the network. You can configure your machine to provide Internet for your SaxonSoc Linux. Of course, you need to setup PPP link between. ESP32 and FPGA. Next, you need to configure your Linux machine on the network to provide Internet connectivity for your SaxonSoc Linux. 
+If your router does not support static routes, but you have some Linux machine on the network. You can configure your machine to provide Internet for your SaxonSoc Linux. Of course, you need to setup PPP link between ESP32 and FPGA. Next, you need to configure your Linux machine on the network to provide Internet connectivity for your SaxonSoc Linux. 
 
 On your Linux machine, issue following commands:
 ```
