@@ -4,6 +4,10 @@ x.x.x.x = FPGA IP address (PPP interface)
 
 y.y.y.y = ESP32 IP address (ESP32 wireless interface)
 
+# Basic networking between Saxon and ESP32
+
+You need to configure PPP according to instructions described here:
+https://github.com/emard/esp32ppp
 
 ## If your router supports static routes
 
