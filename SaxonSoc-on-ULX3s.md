@@ -47,10 +47,12 @@ saveenv
 
 Of course, you have to change all instances of "0:2" and "/dev/mmcblk0p2" to partition where your root partition is located. In above example, it is second partition.
 
+## Extracting rootfs
+
+Saxon supports ext2 only as rootfs. Ext4 probably will not work for you.
+
 ## Upgrade
 
 HDMI version needs reflashing of bios.bin@0x300000.img. It does not need reflash of u-boot.bin@0x310000.img.
 
-## Extracting rootfs
 
-Saxon supports ext2 only as rootfs. Ext4 probably will not work for you.
