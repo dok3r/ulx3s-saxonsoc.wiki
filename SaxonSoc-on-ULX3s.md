@@ -55,4 +55,8 @@ Saxon supports ext2 only as rootfs. Ext4 probably will not work for you.
 
 HDMI version needs reflashing of bios.bin@0x300000.img. It does not need reflash of u-boot.bin@0x310000.img.
 
+## See also
+
+https://github.com/lawrie/saxonsoc-ulx3s-bin/blob/master/linux/u-boot/README.md
+
 
